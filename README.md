@@ -7,12 +7,23 @@ Focus: Pointers, recursion, tree traversal, and keeping time/space complexity lo
 Language: C++ (Standard Library only)
 
 
-Invert Binary Tree (BinaryTree.cpp)
+Invert Binary Tree (`BinaryTree.cpp`)
 
 1) Recursive Subtree Swap: walks through every node with invertTree(TreeNode* root) and flips the left and right pointers in place using std::swap(root->left, root->right).
 2) Terminal Test: builds a small TreeNode tree with new inside main() and prints the swapped child values to make sure the pointers flipped properly.
 
-Symmetric Tree (SymmetricBinaryTree.cpp)
+Symmetric Tree (`SymmetricBinaryTree.cpp`)
 
 1) Mirror Helper (isMirror): checks two branches at the same time—comparing the outer children (leftside->left with rightside->right) and inner children (leftside->right with rightside->left).
 2) Pointer Safety: checks for nullptr before reading -> val so asymmetric branches don't crash the program.
+
+Two Sum (`TwoSum.cpp`)
+
+1. Pair Search: scans through a list of numbers to find two elements that add up to a given target.
+2. Console Check: prints both matching positions and their actual values to make sure the sum hits the target cleanly.
+
+Palindrome Number (`PalindromeNumber.cpp`)
+
+1. Quick Rejection: rules out negative numbers and numbers ending in zero right away so we don't waste extra work.
+2. Two-Pointer Check: steps inward from both ends (`left` and `right`) to verify that the digits read the same forward and backward.
+
