@@ -27,3 +27,9 @@ Palindrome Number (`PalindromeNumber.cpp`)
 1. Quick Rejection: rules out negative numbers and numbers ending in zero right away so we don't waste extra work.
 2. Two-Pointer Check: steps inward from both ends (`left` and `right`) to verify that the digits read the same forward and backward.
 
+Cellular Automata Cave Map (`Map.hpp`, `Map.cpp`)
+
+1) Border and Noise Pass: At first it just looks like static. `Map.hpp` keeps the grid size and function declarations, and `Map.cpp` walls off the outer frame while tossing random walls inside based on `wallChance`.
+2) Neighbor Smoothing and Output: `smoothWithCellularAutomata` copies the grid before changing anything so cells don't mess up their neighbors halfway through a pass. Then `countAliveNeighbors` counts the eight tiles around each spot, turns it into rock if more than four are walls, and leaves the rest open until actual cave rooms show up in the terminal as `█` and `.`.
+
+
